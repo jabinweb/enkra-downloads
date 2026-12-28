@@ -6,6 +6,6 @@ App files for [enkra.cloud](https://enkra.cloud). Enkra blocks porn on your phon
 
 **[Download for Mac](https://github.com/jabinweb/enkra-downloads/releases/download/mac-v0.1.8/Enkra.pkg)** (macOS 12 or later, early version)
 
-**[Download for Windows](https://github.com/jabinweb/enkra-downloads/releases/download/windows-v0.1.4/Enkra-Setup.exe)** (Windows 10 or 11, 64-bit, early version)
+**[Download for Windows](https://github.com/jabinweb/enkra-downloads/releases/download/windows-v0.1.8/Enkra-Setup.exe)** (Windows 10 or 11, 64-bit, early version)
 
 Installation steps are on [enkra.cloud](https://enkra.cloud/#download).
